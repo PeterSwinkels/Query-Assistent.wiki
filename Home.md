@@ -1,0 +1,1 @@
+Dutch language help files can be found in the "Documenten" folder.
